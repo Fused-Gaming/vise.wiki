@@ -1,52 +1,37 @@
-# 📚 FUSED GAMING ACADEMY
-
-## 🧠 AI Engineering Track
+# ![AI](https://img.shields.io/badge/AI%20Engineering-Track-blue?style=flat)
 - [[Module 1 — Prompt Engineering]]
 - [[Red Team Prompting]]
 - [[Autonomous Agent Security]]
 - [[Model Hardening]]
-- [[AI Threat Modeling]]
 
-## 🔗 Web3 Engineering Track
+# ![Web3](https://img.shields.io/badge/Web3%20Engineering-Track-purple?style=flat)
 - [[Solidity Foundations]]
 - [[Smart Contract Security]]
 - [[NFT Engineering]]
 - [[Tokenomics Design Systems]]
 
-## 🛡️ Security Track
+# ![Security](https://img.shields.io/badge/Security%20Ops-Defense-red?style=flat)
+- [[AI Threat Modeling]]
 - [[Web3 Attack Vectors]]
-- [[Operational Security (OpSec)]]
+- [[OpSec]]
 - [[Monitoring & Defense]]
 
 ---
 
-## 🎓 Certification Tokens
-- AI Exploit Engineer
-- Solidity Architect
-- NFT Systems Engineer
-- Tokenomics Strategist
-- Privacy & Security Specialist
-- DevOps Engineer
+# ![Ranks](https://img.shields.io/badge/Certification%20Tokens-9%20Levels-green?style=flat)
+- AI Exploit Engineer  
+- Solidity Architect  
+- NFT Systems Engineer  
+- Tokenomics Strategist  
+- Privacy & Security Protocol  
+- DevOps Engineer  
+- Apprentice Builder  
+- Guru Engineer  
+- Certified Chef
 
 ---
 
-## 🚀 Sprints & Ranks
-- Apprentice Builder (Sprint 1)
-- Guru Engineer (Sprint 2)
-- Certified Chef (Sprint 3)
-
----
-
-## ⚙️ Developer Resources
+# ![Dev](https://img.shields.io/badge/Developers-Tools%20%26%20Docs-yellow?style=flat)
 - [[Repository Structure]]
 - [[Environment Setup]]
 - [[CI/CD Pipelines]]
-- [[API Documentation]]
-- [[Testing Frameworks]]
-
----
-
-## 👥 Community
-- [[Contribution Guide]]
-- [[Issue Triage]]
-- [[Security Disclosure Policy]]
